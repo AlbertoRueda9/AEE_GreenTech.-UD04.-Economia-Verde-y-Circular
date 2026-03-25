@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Salvemos el Planeta - GreenTech</title>
+
+<!-- OPTIMIZACIÓN 1: Eliminación de dependencias externas (Bootstrap, jQuery, Moment, Font Awesome, Google Fonts)-->
+
+<!-- OPTIMIZACIÓN 2: Uso de fuentes del sistema en lugar de Google Fonts-->
+
+    <style>
+      :root {
+        --bg: #f4fdf4;
+        --green: #28a745;
+        --green-dark: #1e7e34;
+        --text: #ffffff;
+        --shadow: rgba(0, 0, 0, 0.8);
+        --button-shadow: rgba(40, 167, 69, 0.4);
+        --footer-bg: #212529;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        font-family:
+          system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif;
+      }
+
+      body {
+        margin: 0;
+        background-color: var(--bg);
+      }
+
+/* OPTIMIZACIÓN 3: Eliminación de Bootstrap → CSS nativo */
+
+      .hero-gigante {
+        min-height: 100svh;
+
+/*OPTIMIZACIÓN 4:Reducción del tamaño de imagen (de 3000px a 1600px) */
+
+        background-image: url("https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=1600&auto=format&fit=crop");
+        background-size: cover;
+        background-position: center;
+        color: var(--text);
+        text-shadow: 2px 2px 5px var(--shadow);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 20px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(3rem, 9vw, 5.5rem);
+        font-weight: 700;
+        line-height: 1.05;
+      }
+
+      p {
+        margin: 1rem 0 0;
+        font-size: clamp(1.25rem, 3vw, 2rem);
+      }
+
+      .btn-eco-redundante {
+        margin-top: 1.5rem;
+        background-color: var(--green);
+        border: 2px solid var(--green-dark);
+        color: #fff;
+        padding: 15px 40px;
+        font-size: 1.5rem;
+        border-radius: 999px;
+        box-shadow: 0 4px 15px var(--button-shadow);
+        cursor: pointer;
+        font: inherit;
+        font-weight: 700;
+      }
+
+      .btn-eco-redundante:hover,
+      .btn-eco-redundante:focus-visible {
+        background-color: var(--green-dark);
+        outline: none;
+      }
+
+      footer {
+        width: 100%;
+        text-align: center;
+        padding: 1rem;
+        background: var(--footer-bg);
+        color: #fff;
+      }
+
+ /* OPTIMIZACIÓN 5:Mejora de accesibilidad */
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero-gigante">
+      <h1>Salvemos el Planeta</h1>
+      <p>Únete a la revolución verde de GreenTech.</p>
+
+<!-- OPTIMIZACIÓN 6: Sustitución de Font Awesome por Unicode -->
+
+      <button class="btn-eco-redundante" type="button">🍃 Quiero ayudar</button>
+    </div>
+
+<!-- OPTIMIZACIÓN 7:Sustitución de jQuery + Moment.js por JS nativo -->
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const anioActual = new Date().getFullYear();
+        const footer = document.createElement("footer");
+        footer.textContent =
+          "GreenTech Solutions © " +
+          anioActual +
+          " - Haciendo un mundo mejor (pero calentando tu CPU)";
+        document.body.appendChild(footer);
+      });
+    </script>
+  </body>
+</html>
